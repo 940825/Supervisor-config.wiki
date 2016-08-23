@@ -13,3 +13,5 @@ Supervisor 主要由2部分组成
 sudo pip install supervisor
 ```
 如果是Ubuntu系统, 也可以用 ```apt-get ```
+
+安装完成边可以使用supervisor管理进程了
